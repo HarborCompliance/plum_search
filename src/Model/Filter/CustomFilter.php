@@ -50,7 +50,7 @@ class CustomFilter extends AbstractFilter
      * @param  array $data Filters values.
      * @return \Cake\ORM\Query\SelectQuery
      */
-    protected function _buildQuery(SelectQuery $query, string $field, $value, array $data = []): SelectQuery
+    protected function _buildQuery(SelectQuery $query, $field, $value, array $data = []): SelectQuery
     {
         $method = $this->getConfig('method');
         if (is_callable($method)) {
